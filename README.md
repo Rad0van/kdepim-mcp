@@ -40,3 +40,7 @@ The headers must match the installed KDE PIM release; after a KDE PIM upgrade, r
 ## Register
 
     claude mcp add --scope user kdepim -- uv run --project ~/Programming/kdepim-mcp python ~/Programming/kdepim-mcp/src/server.py
+
+## Licence
+
+GNU Lesser General Public License, version 3 or (at your option) any later version. The LGPL text is in `LICENSE`; it supplements the GNU GPL version 3, which is in `COPYING`.

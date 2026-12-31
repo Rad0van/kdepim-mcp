@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: LGPL-3.0-or-later
 """MCP server for local KMail / KOrganizer / KAddressBook data (KDE PIM, Akonadi).
 
 All data access goes through the `akpim` helper (helper/main.cpp), which talks

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: LGPL-3.0-or-later
 """Send one test mail through mail_send and watch it leave.
 
 Sender identity and recipient come from the environment so that no address

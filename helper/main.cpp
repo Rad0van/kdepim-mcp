@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
 // akpim: a small JSON command-line bridge to Akonadi.
 //
 //   akpim <command>        request JSON object on stdin, result JSON on stdout
